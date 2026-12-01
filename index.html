@@ -117,6 +117,8 @@ footer{color:var(--mut);text-align:center;font-size:12.5px;padding:20px}
   <div class="att" id="appr"></div>
   <h2>⚠️ דורש תשומת לב</h2>
   <div class="att" id="att"></div>
+  <h2>📝 חוות דעת – מה אני חושב על הביצועים</h2>
+  <div class="att" id="opinion"></div>
   <h2>ביצועי סושיאל – 14 הימים האחרונים מול 14 הקודמים</h2>
   <div class="kpis" id="kpis"></div>
   <h2>צמיחת עוקבים – 30 הימים האחרונים</h2>
@@ -296,6 +298,13 @@ fetch("data/approvals.json?"+Date.now()).then(r=>r.json()).then(ap=>{
   const rows=(Array.isArray(ap)?ap:[]).slice().sort((p,q)=>Number(p.order)-Number(q.order));
   document.getElementById("appr").innerHTML = rows.length ? rows.map((r,i)=>`<div class="it"><span><b>${i+1}.</b> ${r.type==="אישור"?"🟡":"🔴"}</span><div><b>${esc(r.item)}</b> · <span style="color:var(--mut);font-size:12.5px">${r.type==="אישור"?"לאישורך":"משימה שלך"}${r.since?" · מחכה מ-"+esc(String(r.since).slice(8,10)+"."+String(r.since).slice(5,7)):""}</span><br>${esc(r.details)}</div></div>`).join("") : '<div class="ok">✅ אין כרגע משהו שמחכה לך</div>';
 }).catch(()=>{ document.getElementById("appr").innerHTML='<div class="ok">—</div>'; });
+fetch("data/opinion.json?"+Date.now()).then(r=>r.json()).then(op=>{
+  const rows=(Array.isArray(op)?op:[]).slice().sort((p,q)=>Number(p.order)-Number(q.order));
+  const G=[["verdict",""],["good","👍 מה עובד"],["bad","👎 מה לא עובד"],["why","🔍 למה"],["next","🎯 מה הייתי עושה עכשיו"]];
+  document.getElementById("opinion").innerHTML = rows.length ? G.map(([k,t])=>{const it=rows.filter(r=>r.kind===k); if(!it.length) return "";
+    return k==="verdict" ? `<div class="it" style="border-inline-start:3px solid var(--gold)"><div><b>${esc(it[0].text)}</b></div></div>`
+      : `<div class="it"><div><b style="color:var(--gold)">${t}</b><ul style="margin:6px 0 0;padding-inline-start:1.3em">${it.map(r=>`<li style="margin:3px 0">${esc(r.text)}</li>`).join("")}</ul></div></div>`;}).join("") + '<div style="color:var(--mut);font-size:12.5px;margin-top:4px">מבוסס על נתוני Metricool · מתעדכן כל שבוע</div>' : '<div class="ok">—</div>';
+}).catch(()=>{});
 fetch("data/fb_groups.json?"+Date.now()).then(r=>r.json()).then(gs=>{
   document.getElementById("groups").innerHTML = gs.map((g,i)=>`<div class="grp"><h3>${esc(g.category)}</h3><span class="tag">${esc(g.status||"")}</span>
    <div class="row"><b style="color:var(--gold)">חיפוש בפייסבוק:</b> ${esc(g.search)}</div><div class="row"><b style="color:var(--gold)">למה:</b> ${esc(g.why)}</div>
