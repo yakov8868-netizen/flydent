@@ -26,5 +26,33 @@
   "group_url": "https://www.facebook.com/groups/829012060965861",
   "status": "excluded",
   "note": "rules forbid self-promotion"
+ },
+ {
+  "date": "2026-12-07",
+  "group_name": "פורום גימלאים",
+  "group_url": "https://www.facebook.com/groups/832757830265059",
+  "status": "posted",
+  "note": "posted as Fly Dent page – 5 questions to ask before full-mouth rehab; post pending admin approval"
+ },
+ {
+  "date": "2026-12-07",
+  "group_name": "גמלאים, פנסיונרים, אזרחים ותיקים",
+  "group_url": "https://www.facebook.com/groups/1788018948337232",
+  "status": "posted",
+  "note": "posted as Fly Dent page – how it works step by step; published immediately"
+ },
+ {
+  "date": "2026-12-07",
+  "group_name": "+ 60 ששים פלוס החיים יפים",
+  "group_url": "https://www.facebook.com/groups/391749068602854",
+  "status": "skipped_rules",
+  "note": "commercial posts only via paid track arranged by DM to admin (admin posts them) – no DMs allowed, skip"
+ },
+ {
+  "date": "2026-12-07",
+  "group_name": "טיפולי שיניים בחו״ל",
+  "group_url": "https://www.facebook.com/groups/213340617448942",
+  "status": "skipped_rules",
+  "note": "Fly Dent page already has 2 posts pending admin approval there – don't add more until they are handled"
  }
 ]
