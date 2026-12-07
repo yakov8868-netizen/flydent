@@ -75,13 +75,13 @@
   "name": "Clinic Doron · קליניק דורון",
   "market": "גאורגיה · \"מרפאה ישראלית בגאורגיה\"",
   "handle": "_doron_clinic",
-  "followers": 92,
+  "followers": 98,
   "posts": 3,
-  "as_of": "2026-11-24",
+  "as_of": "2026-12-07",
   "source": "המשתמש שלח ב-13.11 · עמוד פייסבוק, כ-1,000 פוסטים, 96% המליצו (19 ביקורות), וואטסאפ, אתר doron-clinic.co.il",
   "added": "2026-11-13",
   "fb_page": "https://www.facebook.com/profile.php?id=100065358045803",
-  "fb_followers": 3100
+  "fb_followers": 3200
  },
  {
   "name": "Yossi Dent · יוסי דנט",
@@ -207,11 +207,11 @@
   "name": "Premium Dentravel IL · פרמיום דנטראוול",
   "market": "אלבניה",
   "handle": "premium_dentravel.il",
-  "followers": 342,
-  "posts": 34,
+  "followers": 396,
+  "posts": 46,
   "fb_page": "https://www.facebook.com/profile.php?id=61591733870126",
-  "fb_followers": 64,
-  "as_of": "2026-11-22",
+  "fb_followers": 75,
+  "as_of": "2026-12-07",
   "source": "חיפוש פוסטים בפייסבוק 'טיפולי שיניים בחו״ל'",
   "added": "2026-11-14"
  },
@@ -310,5 +310,17 @@
   "as_of": "2026-12-03",
   "source": "חיפוש פוסטים בפייסבוק – 'טיפולי שיניים בחו\"ל'",
   "added": "2026-12-03"
+ },
+ {
+  "name": "Global Clinics IL",
+  "market": "דובאי / אלבניה (רשת מרפאות)",
+  "handle": "theglobalclinics",
+  "followers": 39,
+  "posts": 21,
+  "fb_page": "https://www.facebook.com/profile.php?id=61574157050799",
+  "fb_followers": 517,
+  "as_of": "2026-12-07",
+  "source": "חיפוש פוסטים בפייסבוק 'טיפולי שיניים בחול'",
+  "added": "2026-12-07"
  }
 ]
