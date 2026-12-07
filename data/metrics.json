@@ -5359,11 +5359,11 @@
    "name": "Ella Medical · אלה מדיקל",
    "market": "גאורגיה",
    "handle": "ella_medical",
-   "followers": 627,
+   "followers": 642,
    "posts": 166,
    "fb_page": "https://www.facebook.com/ellamedicalil",
-   "fb_followers": 338,
-   "as_of": "2026-11-21",
+   "fb_followers": 361,
+   "as_of": "2026-12-07",
    "source": "חיפוש פוסטים בפייסבוק 'שיקום פה המלצה'",
    "added": "2026-11-14"
   },
@@ -5449,6 +5449,18 @@
    "fb_followers": 517,
    "as_of": "2026-12-07",
    "source": "חיפוש פוסטים בפייסבוק 'טיפולי שיניים בחול'",
+   "added": "2026-12-07"
+  },
+  {
+   "name": "Caspian.medical IL",
+   "market": "אזרבייג'ן (באקו) · תיירות רפואית לישראלים",
+   "handle": null,
+   "followers": null,
+   "posts": null,
+   "fb_page": "https://www.facebook.com/profile.php?id=61596874654390",
+   "fb_followers": 1,
+   "as_of": "2026-12-07",
+   "source": "חיפוש פוסטים בפייסבוק 'טיפולי שיניים בחו״ל' 7.12",
    "added": "2026-12-07"
   }
  ]
