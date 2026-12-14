@@ -5335,11 +5335,11 @@
    "name": "Premium Dentravel IL · פרמיום דנטראוול",
    "market": "אלבניה",
    "handle": "premium_dentravel.il",
-   "followers": 404,
+   "followers": 407,
    "posts": 48,
    "fb_page": "https://www.facebook.com/profile.php?id=61591733870126",
    "fb_followers": 75,
-   "as_of": "2026-12-11",
+   "as_of": "2026-12-13",
    "source": "חיפוש פוסטים בפייסבוק 'טיפולי שיניים בחו״ל'",
    "added": "2026-11-14"
   },
@@ -5474,6 +5474,18 @@
    "as_of": "2026-12-11",
    "source": "חיפוש פוסטים בפייסבוק 'השתלות שיניים המלצה'",
    "added": "2026-12-11"
+  },
+  {
+   "name": "Smile Again",
+   "market": "גאורגיה · שיקום פה והשתלות לישראלים (ממומן בפייסבוק)",
+   "handle": null,
+   "followers": null,
+   "posts": null,
+   "fb_page": "https://www.facebook.com/profile.php?id=61596707420190",
+   "fb_followers": 2,
+   "as_of": "2026-12-13",
+   "source": "חיפוש פוסטים בפייסבוק 'טיפולי שיניים בחו״ל'",
+   "added": "2026-12-13"
   }
  ]
 }
