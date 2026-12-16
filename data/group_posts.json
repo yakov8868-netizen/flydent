@@ -1,86 +1,182 @@
 [
- {
-  "date": "2026-11-17",
-  "group_name": "🇦🇪 דובאי ואבו דאבי - איחוד האמירויות | טיפים והמלצות",
-  "group_url": "https://www.facebook.com/groups/1739521060258588",
-  "status": "posted",
-  "note": "posted as Fly Dent page – 4 things to check before treatment abroad"
- },
- {
-  "date": "2026-11-17",
-  "group_name": "דובאי ואבו דאבי למטיילים",
-  "group_url": "https://www.facebook.com/groups/2408010419590648",
-  "status": "posted",
-  "note": "posted as Fly Dent page – how it works in 4 steps"
- },
- {
-  "date": "2026-11-17",
-  "group_name": "ישראלים מטיילים בדובאי - הקבוצה הרשמית",
-  "group_url": "https://www.facebook.com/groups/israelisdubai",
-  "status": "excluded",
-  "note": "rules forbid any advertising"
- },
- {
-  "date": "2026-11-17",
-  "group_name": "דובאי ואבו דאבי למטייל הישראלי",
-  "group_url": "https://www.facebook.com/groups/829012060965861",
-  "status": "excluded",
-  "note": "rules forbid self-promotion"
- },
- {
-  "date": "2026-12-07",
-  "group_name": "פורום גימלאים",
-  "group_url": "https://www.facebook.com/groups/832757830265059",
-  "status": "posted",
-  "note": "posted as Fly Dent page – 5 questions to ask before full-mouth rehab; post pending admin approval"
- },
- {
-  "date": "2026-12-07",
-  "group_name": "גמלאים, פנסיונרים, אזרחים ותיקים",
-  "group_url": "https://www.facebook.com/groups/1788018948337232",
-  "status": "posted",
-  "note": "posted as Fly Dent page – how it works step by step; published immediately"
- },
- {
-  "date": "2026-12-07",
-  "group_name": "+ 60 ששים פלוס החיים יפים",
-  "group_url": "https://www.facebook.com/groups/391749068602854",
-  "status": "skipped_rules",
-  "note": "commercial posts only via paid track arranged by DM to admin (admin posts them) – no DMs allowed, skip"
- },
- {
-  "date": "2026-12-07",
-  "group_name": "טיפולי שיניים בחו״ל",
-  "group_url": "https://www.facebook.com/groups/213340617448942",
-  "status": "skipped_rules",
-  "note": "Fly Dent page already has 2 posts pending admin approval there – don't add more until they are handled"
- },
- {
-  "date": "2026-12-13",
-  "group_name": "הגיל השלישי במקום הראשון",
-  "group_url": "https://www.facebook.com/groups/gilshlishi",
-  "status": "posted",
-  "note": "posted as Fly Dent page – where to start with full-mouth rehab (CT, plan, DHA clinic, comfort, follow-up); published immediately; rules only courtesy/no hate"
- },
- {
-  "date": "2026-12-13",
-  "group_name": "הגיל השלישי",
-  "group_url": "https://www.facebook.com/groups/HAGILH3",
-  "status": "skipped_rules",
-  "note": "Fly Dent page already has a post pending admin approval since 25.11.2026 (not in this log) – don't add more"
- },
- {
-  "date": "2026-12-13",
-  "group_name": "גיל 50...וקצת טיפים. לחיים",
-  "group_url": "https://www.facebook.com/groups/828161851465022",
-  "status": "skipped_rules",
-  "note": "no rules listed, but Fly Dent page already has post(s) pending admin approval there – don't add more"
- },
- {
-  "date": "2026-12-13",
-  "group_name": "חמישים פלוס",
-  "group_url": "https://www.facebook.com/groups/238122419562974",
-  "status": "excluded",
-  "note": "rules: not a platform for advertising posts"
- }
+  {
+    "date": "2026-11-17",
+    "group_name": "🇦🇪 דובאי ואבו דאבי - איחוד האמירויות | טיפים והמלצות",
+    "group_url": "https://www.facebook.com/groups/1739521060258588",
+    "status": "posted",
+    "note": "posted as Fly Dent page – 4 things to check before treatment abroad"
+  },
+  {
+    "date": "2026-11-17",
+    "group_name": "דובאי ואבו דאבי למטיילים",
+    "group_url": "https://www.facebook.com/groups/2408010419590648",
+    "status": "posted",
+    "note": "posted as Fly Dent page – how it works in 4 steps"
+  },
+  {
+    "date": "2026-11-17",
+    "group_name": "ישראלים מטיילים בדובאי - הקבוצה הרשמית",
+    "group_url": "https://www.facebook.com/groups/israelisdubai",
+    "status": "excluded",
+    "note": "rules forbid any advertising"
+  },
+  {
+    "date": "2026-11-17",
+    "group_name": "דובאי ואבו דאבי למטייל הישראלי",
+    "group_url": "https://www.facebook.com/groups/829012060965861",
+    "status": "excluded",
+    "note": "rules forbid self-promotion"
+  },
+  {
+    "date": "2026-12-07",
+    "group_name": "פורום גימלאים",
+    "group_url": "https://www.facebook.com/groups/832757830265059",
+    "status": "posted",
+    "note": "posted as Fly Dent page – 5 questions to ask before full-mouth rehab; post pending admin approval"
+  },
+  {
+    "date": "2026-12-07",
+    "group_name": "גמלאים, פנסיונרים, אזרחים ותיקים",
+    "group_url": "https://www.facebook.com/groups/1788018948337232",
+    "status": "posted",
+    "note": "posted as Fly Dent page – how it works step by step; published immediately"
+  },
+  {
+    "date": "2026-12-07",
+    "group_name": "+ 60 ששים פלוס החיים יפים",
+    "group_url": "https://www.facebook.com/groups/391749068602854",
+    "status": "skipped_rules",
+    "note": "commercial posts only via paid track arranged by DM to admin (admin posts them) – no DMs allowed, skip"
+  },
+  {
+    "date": "2026-12-07",
+    "group_name": "טיפולי שיניים בחו״ל",
+    "group_url": "https://www.facebook.com/groups/213340617448942",
+    "status": "skipped_rules",
+    "note": "Fly Dent page already has 2 posts pending admin approval there – don't add more until they are handled"
+  },
+  {
+    "date": "2026-12-13",
+    "group_name": "הגיל השלישי במקום הראשון",
+    "group_url": "https://www.facebook.com/groups/gilshlishi",
+    "status": "posted",
+    "note": "posted as Fly Dent page – where to start with full-mouth rehab (CT, plan, DHA clinic, comfort, follow-up); published immediately; rules only courtesy/no hate"
+  },
+  {
+    "date": "2026-12-13",
+    "group_name": "הגיל השלישי",
+    "group_url": "https://www.facebook.com/groups/HAGILH3",
+    "status": "skipped_rules",
+    "note": "Fly Dent page already has a post pending admin approval since 25.11.2026 (not in this log) – don't add more"
+  },
+  {
+    "date": "2026-12-13",
+    "group_name": "גיל 50...וקצת טיפים. לחיים",
+    "group_url": "https://www.facebook.com/groups/828161851465022",
+    "status": "skipped_rules",
+    "note": "no rules listed, but Fly Dent page already has post(s) pending admin approval there – don't add more"
+  },
+  {
+    "date": "2026-12-13",
+    "group_name": "חמישים פלוס",
+    "group_url": "https://www.facebook.com/groups/238122419562974",
+    "status": "excluded",
+    "note": "rules: not a platform for advertising posts"
+  },
+  {
+    "date": "2026-12-16",
+    "group_name": "צעירים לנצח 60 פלוס - טיולים ואגדות",
+    "group_url": "https://www.facebook.com/groups/MIDDLETRIP",
+    "status": "posted",
+    "posted_as": "Fly Dent Dubai - טיפולי שיניים בחו\"ל",
+    "note": "posted as Fly Dent page (author confirmed on screenshot) – signs it may be time for a dental check (60+ angle); pending admin approval; admin membership questionnaire appeared and was closed unanswered"
+  },
+  {
+    "date": "2026-12-16",
+    "group_name": "מעל 60 ולא קשישים",
+    "group_url": "https://www.facebook.com/groups/263145391354523",
+    "status": "skipped_rules",
+    "posted_as": null,
+    "note": "14-day rule: Fly Dent page already posted there 15.12.2026 (not in this log)"
+  },
+  {
+    "date": "2026-12-16",
+    "group_name": "גימלאים",
+    "group_url": "https://www.facebook.com/groups/77029542403",
+    "status": "skipped_rules",
+    "posted_as": null,
+    "note": "14-day rule: Fly Dent page already posted there 12.12.2026 (not in this log)"
+  },
+  {
+    "date": "2026-12-16",
+    "group_name": "נשים 50+",
+    "group_url": "https://www.facebook.com/groups/779696432131436",
+    "status": "page_not_allowed",
+    "posted_as": null,
+    "note": "no post composer offered to the Fly Dent page"
+  },
+  {
+    "date": "2026-12-16",
+    "group_name": "גמלאים, פנסיונרים ומה שבינהם",
+    "group_url": "https://www.facebook.com/groups/gmlem",
+    "status": "skipped_rules",
+    "posted_as": null,
+    "note": "Fly Dent page already has a post pending admin approval there – no more until approved"
+  },
+  {
+    "date": "2026-12-16",
+    "group_name": "חברים שאוהבים את גיל הזהב - מעגלי החיים +60",
+    "group_url": "https://www.facebook.com/groups/194891740865798",
+    "status": "skipped_rules",
+    "posted_as": null,
+    "note": "Fly Dent page already has a post pending admin approval there – no more until approved"
+  },
+  {
+    "date": "2026-12-16",
+    "group_name": "הכל על הגיל השלישי",
+    "group_url": "https://www.facebook.com/groups/437358180033251",
+    "status": "skipped_rules",
+    "posted_as": null,
+    "note": "Fly Dent page already has a post pending admin approval there – no more until approved"
+  },
+  {
+    "date": "2026-12-16",
+    "group_name": "אשדוד שלנו בפייסבוק",
+    "group_url": "https://www.facebook.com/groups/1550130125239352",
+    "status": "skipped_rules",
+    "posted_as": null,
+    "note": "Fly Dent page already has a post pending admin approval there – no more until approved"
+  },
+  {
+    "date": "2026-12-16",
+    "group_name": "תושבי ראשון לציון רחובות נס ציונה והסביבה",
+    "group_url": "https://www.facebook.com/groups/745195899194226",
+    "status": "skipped_rules",
+    "posted_as": null,
+    "note": "Fly Dent page already has a post pending admin approval there – no more until approved"
+  },
+  {
+    "date": "2026-12-16",
+    "group_name": "גימלאי ישראל בני 60 פלוס",
+    "group_url": "https://www.facebook.com/groups/4142384092514222",
+    "status": "skipped_rules",
+    "posted_as": null,
+    "note": "Fly Dent page already has a post pending admin approval there – no more until approved"
+  },
+  {
+    "date": "2026-12-16",
+    "group_name": "שאל רופא | צוות רפואי | חוכמת ההמונים",
+    "group_url": "https://www.facebook.com/groups/1002922959803235",
+    "status": "excluded",
+    "posted_as": null,
+    "note": "rules: promotion/self-promotion forbidden"
+  },
+  {
+    "date": "2026-12-16",
+    "group_name": "שאל רופא | צוות מקצועי | חוכמת ההמונים",
+    "group_url": "https://www.facebook.com/groups/1619752788979989",
+    "status": "excluded",
+    "posted_as": null,
+    "note": "rules: no ads/marketing except group owners; no offering medical treatments"
+  }
 ]
