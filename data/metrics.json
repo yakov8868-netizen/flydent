@@ -1,20 +1,6 @@
 {
- "updated": "2026-12-25T06:50:08.023377+00:00",
+ "updated": "2026-12-26T06:50:21.536959+00:00",
  "days": [
-  {
-   "d": "24.12.25",
-   "iso": "2025-12-24",
-   "ig_reach": null,
-   "ig_views": 12,
-   "ig_followers": null,
-   "fb_views": null,
-   "fb_followers": null,
-   "ig_interactions": null,
-   "ig_gained": null,
-   "ig_lost": null,
-   "fb_gained": null,
-   "fb_lost": null
-  },
   {
    "d": "25.12.25",
    "iso": "2025-12-25",
@@ -5061,7 +5047,7 @@
    "ig_reach": 164,
    "ig_views": 209,
    "ig_followers": 5062,
-   "fb_views": 88,
+   "fb_views": 238,
    "fb_followers": 292,
    "ig_interactions": 3,
    "ig_gained": 0,
@@ -5077,7 +5063,7 @@
    "ig_followers": 5060,
    "fb_views": 37,
    "fb_followers": 292,
-   "ig_interactions": 1,
+   "ig_interactions": 2,
    "ig_gained": 1,
    "ig_lost": 1,
    "fb_gained": 0,
@@ -5100,7 +5086,7 @@
   {
    "d": "23.12.26",
    "iso": "2026-12-23",
-   "ig_reach": 105,
+   "ig_reach": 486,
    "ig_views": 766,
    "ig_followers": 5057,
    "fb_views": 1995,
@@ -5114,12 +5100,26 @@
   {
    "d": "24.12.26",
    "iso": "2026-12-24",
-   "ig_reach": 105,
-   "ig_views": 163,
-   "ig_followers": null,
+   "ig_reach": 125,
+   "ig_views": 940,
+   "ig_followers": 5046,
    "fb_views": 446,
    "fb_followers": 293,
    "ig_interactions": 2,
+   "ig_gained": 0,
+   "ig_lost": 3,
+   "fb_gained": 0,
+   "fb_lost": 0
+  },
+  {
+   "d": "25.12.26",
+   "iso": "2026-12-25",
+   "ig_reach": 658,
+   "ig_views": 940,
+   "ig_followers": null,
+   "fb_views": 4491,
+   "fb_followers": 293,
+   "ig_interactions": 1,
    "ig_gained": null,
    "ig_lost": null,
    "fb_gained": 0,
@@ -5522,6 +5522,30 @@
    "as_of": "2026-12-24",
    "source": "נראה בקבוצה טיפולי שיניים בחו״ל (מדיה אחרונה)",
    "added": "2026-12-24"
+  },
+  {
+   "name": "אוריינטלית תיירות רפואית",
+   "market": "חו״ל (תיירות מרפא)",
+   "handle": null,
+   "followers": null,
+   "posts": null,
+   "fb_page": "https://www.facebook.com/profile.php?id=100063502454863",
+   "fb_followers": 1400,
+   "as_of": "2026-12-26",
+   "source": "פוסט בקבוצת טיפולי שיניים ואסתטיקה בחו״ל (חיפוש פייסבוק)",
+   "added": "2026-12-26"
+  },
+  {
+   "name": "Smile trip il",
+   "market": "חו״ל (תיירות מרפא)",
+   "handle": null,
+   "followers": null,
+   "posts": null,
+   "fb_page": "https://www.facebook.com/profile.php?id=61597786357740",
+   "fb_followers": 3,
+   "as_of": "2026-12-26",
+   "source": "חיפוש פייסבוק 'טיפולי שיניים בחו״ל'",
+   "added": "2026-12-26"
   }
  ]
 }
