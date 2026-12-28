@@ -1,20 +1,6 @@
 {
- "updated": "2026-12-27T06:50:45.079616+00:00",
+ "updated": "2026-12-28T06:50:25.387785+00:00",
  "days": [
-  {
-   "d": "26.12.25",
-   "iso": "2025-12-26",
-   "ig_reach": null,
-   "ig_views": 4,
-   "ig_followers": null,
-   "fb_views": 2,
-   "fb_followers": null,
-   "ig_interactions": null,
-   "ig_gained": null,
-   "ig_lost": null,
-   "fb_gained": null,
-   "fb_lost": null
-  },
   {
    "d": "27.12.25",
    "iso": "2025-12-27",
@@ -4965,7 +4951,7 @@
    "ig_followers": 5065,
    "fb_views": 79,
    "fb_followers": 292,
-   "ig_interactions": 1,
+   "ig_interactions": 2,
    "ig_gained": 0,
    "ig_lost": 1,
    "fb_gained": 0,
@@ -5061,7 +5047,7 @@
    "ig_reach": 596,
    "ig_views": 868,
    "ig_followers": 5059,
-   "fb_views": 768,
+   "fb_views": 1978,
    "fb_followers": 292,
    "ig_interactions": 1,
    "ig_gained": 0,
@@ -5114,15 +5100,29 @@
   {
    "d": "26.12.26",
    "iso": "2026-12-26",
-   "ig_reach": 464,
-   "ig_views": 644,
-   "ig_followers": null,
+   "ig_reach": 37,
+   "ig_views": 54,
+   "ig_followers": 5059,
    "fb_views": 4391,
    "fb_followers": 294,
    "ig_interactions": 1,
+   "ig_gained": 2,
+   "ig_lost": 0,
+   "fb_gained": 1,
+   "fb_lost": 0
+  },
+  {
+   "d": "27.12.26",
+   "iso": "2026-12-27",
+   "ig_reach": 37,
+   "ig_views": 54,
+   "ig_followers": null,
+   "fb_views": 89,
+   "fb_followers": 294,
+   "ig_interactions": 2,
    "ig_gained": null,
    "ig_lost": null,
-   "fb_gained": 1,
+   "fb_gained": 0,
    "fb_lost": 0
   }
  ],
