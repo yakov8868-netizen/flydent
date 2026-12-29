@@ -1,20 +1,6 @@
 {
- "updated": "2026-12-28T06:50:25.387785+00:00",
+ "updated": "2026-12-29T06:50:59.931132+00:00",
  "days": [
-  {
-   "d": "27.12.25",
-   "iso": "2025-12-27",
-   "ig_reach": null,
-   "ig_views": null,
-   "ig_followers": null,
-   "fb_views": null,
-   "fb_followers": null,
-   "ig_interactions": null,
-   "ig_gained": null,
-   "ig_lost": null,
-   "fb_gained": null,
-   "fb_lost": null
-  },
   {
    "d": "28.12.25",
    "iso": "2025-12-28",
@@ -5061,12 +5047,12 @@
    "ig_reach": 486,
    "ig_views": 766,
    "ig_followers": 5057,
-   "fb_views": 1995,
-   "fb_followers": 292,
+   "fb_views": 2929,
+   "fb_followers": 293,
    "ig_interactions": null,
    "ig_gained": 1,
    "ig_lost": 1,
-   "fb_gained": 0,
+   "fb_gained": 1,
    "fb_lost": 0
   },
   {
@@ -5100,8 +5086,8 @@
   {
    "d": "26.12.26",
    "iso": "2026-12-26",
-   "ig_reach": 37,
-   "ig_views": 54,
+   "ig_reach": 474,
+   "ig_views": 666,
    "ig_followers": 5059,
    "fb_views": 4391,
    "fb_followers": 294,
@@ -5114,12 +5100,26 @@
   {
    "d": "27.12.26",
    "iso": "2026-12-27",
-   "ig_reach": 37,
-   "ig_views": 54,
-   "ig_followers": null,
+   "ig_reach": 69,
+   "ig_views": 62,
+   "ig_followers": 5059,
    "fb_views": 89,
    "fb_followers": 294,
    "ig_interactions": 2,
+   "ig_gained": 0,
+   "ig_lost": 0,
+   "fb_gained": 0,
+   "fb_lost": 0
+  },
+  {
+   "d": "28.12.26",
+   "iso": "2026-12-28",
+   "ig_reach": 39,
+   "ig_views": 62,
+   "ig_followers": null,
+   "fb_views": 122,
+   "fb_followers": 294,
+   "ig_interactions": null,
    "ig_gained": null,
    "ig_lost": null,
    "fb_gained": 0,
@@ -5546,6 +5546,18 @@
    "as_of": "2026-12-26",
    "source": "חיפוש פייסבוק 'טיפולי שיניים בחו״ל'",
    "added": "2026-12-26"
+  },
+  {
+   "name": "DentWay · תיירות מרפא ושיקום הפה (גאורגיה)",
+   "market": "Georgia",
+   "handle": null,
+   "followers": null,
+   "posts": null,
+   "fb_page": "https://www.facebook.com/dentway.israel",
+   "fb_followers": 12,
+   "as_of": "2026-12-29",
+   "source": "Facebook search 'טיפולי שיניים בחול' – page post 24.12",
+   "added": "2026-12-29"
   }
  ]
 }
