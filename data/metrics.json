@@ -1,20 +1,6 @@
 {
- "updated": "2026-12-29T06:50:59.931132+00:00",
+ "updated": "2026-12-30T06:50:59.430358+00:00",
  "days": [
-  {
-   "d": "28.12.25",
-   "iso": "2025-12-28",
-   "ig_reach": null,
-   "ig_views": 34,
-   "ig_followers": null,
-   "fb_views": 4,
-   "fb_followers": null,
-   "ig_interactions": null,
-   "ig_gained": null,
-   "ig_lost": null,
-   "fb_gained": null,
-   "fb_lost": null
-  },
   {
    "d": "29.12.25",
    "iso": "2025-12-29",
@@ -5061,7 +5047,7 @@
    "ig_reach": 125,
    "ig_views": 233,
    "ig_followers": 5046,
-   "fb_views": 446,
+   "fb_views": 453,
    "fb_followers": 293,
    "ig_interactions": 2,
    "ig_gained": 0,
@@ -5101,7 +5087,7 @@
    "d": "27.12.26",
    "iso": "2026-12-27",
    "ig_reach": 69,
-   "ig_views": 62,
+   "ig_views": 98,
    "ig_followers": 5059,
    "fb_views": 89,
    "fb_followers": 294,
@@ -5114,10 +5100,24 @@
   {
    "d": "28.12.26",
    "iso": "2026-12-28",
-   "ig_reach": 39,
-   "ig_views": 62,
-   "ig_followers": null,
+   "ig_reach": 49,
+   "ig_views": 71,
+   "ig_followers": 5059,
    "fb_views": 122,
+   "fb_followers": 294,
+   "ig_interactions": 1,
+   "ig_gained": 0,
+   "ig_lost": 0,
+   "fb_gained": 0,
+   "fb_lost": 0
+  },
+  {
+   "d": "29.12.26",
+   "iso": "2026-12-29",
+   "ig_reach": 22,
+   "ig_views": 76,
+   "ig_followers": null,
+   "fb_views": 58,
    "fb_followers": 294,
    "ig_interactions": null,
    "ig_gained": null,
@@ -5558,6 +5558,18 @@
    "as_of": "2026-12-29",
    "source": "Facebook search 'טיפולי שיניים בחול' – page post 24.12",
    "added": "2026-12-29"
+  },
+  {
+   "name": "ClinicsBook · קליניקסבוק",
+   "market": "גאורגיה / מולדובה / ישראל",
+   "handle": "clinicsbook",
+   "followers": 329,
+   "posts": 38,
+   "fb_page": "https://www.facebook.com/ClinicsBook.Home",
+   "fb_followers": 1000,
+   "as_of": "2026-12-30",
+   "source": "חיפוש פייסבוק – פוסט ממומן 'טיפולי שיניים בחו\"ל'",
+   "added": "2026-12-30"
   }
  ]
 }
